@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><title>Lyz&amp;LexiGift</title>
+<style>
+@font-face{font-family:pixel;src:url(pixel.ttf)}
+*{box-sizing:border-box}
+body{margin:0;background:#211b42;color:#fff2d5;font:22px pixel,monospace;text-align:center}
+body:before{content:"";position:fixed;inset:0;background:linear-gradient(#19103822,transparent 65%,#16103155),url(forest.gif) center/cover;image-rendering:pixelated;transition:transform 1s;z-index:-1}
+body.reading:before{background:url(clearing.gif) 46% center/cover}
+main{height:100svh;min-height:520px;position:relative;overflow:hidden}
+img{image-rendering:pixelated}
+button{background:none;border:none;font:inherit;color:inherit;cursor:pointer;padding:0}
+button:focus-visible{outline:3px dashed #ffdc89;outline-offset:5px}
+[hidden]{display:none!important}
+#home{position:absolute;top:9%;width:100%;text-shadow:0 4px #2a1c4e,0 0 12px #20163e}
+h1{margin:0;font-size:clamp(43px,min(11vw,13vh),132px);letter-spacing:-.045em;line-height:1.12;text-shadow:0 .06em #61385b,0 .1em #251946,0 0 20px #281855}
+h1 span{color:#ffb9c4}
+.ornament{display:flex;align-items:center;justify-content:center;gap:15px;color:#ffe2a3;font-size:20px}
+.ornament:before,.ornament:after{content:"";width:78px;height:2px;background:currentColor;box-shadow:0 2px #493060}
+svg{width:28px;fill:#ffaabd;filter:drop-shadow(0 3px #793e62)}
+.mail{display:flex;justify-content:center;gap:clamp(30px,7vw,120px);margin-top:5vh}
+.mail button{font-size:clamp(23px,4vh,38px);text-shadow:0 3px #372044,0 0 8px #21173b}
+.mail img{display:block;width:clamp(100px,min(35vw,20vh),184px);filter:drop-shadow(0 6px #26194499);transition:transform .2s}
+.mail button:hover img,.mail button:focus-visible img{transform:translateY(-8px) scale(1.1)}
+footer{position:absolute;bottom:5%;left:50%;transform:translateX(-50%);display:flex;align-items:end;width:min(94%,730px);justify-content:center}
+#character{width:min(23vw,22vh,186px);margin-right:8px;filter:drop-shadow(0 5px #22173888)}
+.box,#back{background:#fff0d4;color:#623f43;border:3px solid #633c49;box-shadow:inset 0 0 0 4px #edbd92,0 5px #33203f;border-radius:14px}
+.box{position:relative;text-align:left;padding:26px 26px 21px;font-size:clamp(18px,2.1vw,25px);line-height:1.25}
+#speaker{position:absolute;top:-19px;left:18px;background:#a74f68;border:3px solid #623448;color:#fff2da;border-radius:8px;padding:2px 16px;font-size:20px}
+#back{position:absolute;top:22px;left:20px;padding:9px 16px;font-size:18px}
+#next{display:block;margin:12px 0 0 auto;color:#963d59;font-size:18px}
+#next:hover{text-decoration:underline}
+.reading .box{flex:1}
+#dots{width:75px}
+@media(max-width:600px){#home{top:15%}.mail{margin-top:7vh}footer{bottom:6%}.box{padding:23px 15px 16px}#character{margin-right:0}.reading footer{display:block}.reading #character{display:block;width:140px;margin:0 auto 2px}}
+@media(max-height:600px){#home{top:4%}.mail{margin-top:1vh}.box{font-size:17px}footer{bottom:3%}}
+body:not(.reading) #character{width:min(28vw,26vh,220px);flex:none}
+.box{text-align:center;text-wrap:balance;min-width:0}
+#speaker{left:50%;transform:translateX(-50%);white-space:nowrap}
+#next{margin:12px auto 0}
+@media(max-height:660px){#home{top:4%}.mail{margin-top:2vh}}
+@media(min-width:601px) and (max-height:519px){main{min-height:360px}.mail img{width:23vh}#home{top:2%}.mail{margin-top:0}}
+.reading #character{width:min(28vw,26vh,220px);flex:none}
+#dots{position:absolute;transform:translate(-50%,-100%);pointer-events:none} footer:has(#dots:not([hidden])) .box{visibility:hidden}
+@media(max-width:600px){.reading #character{width:min(170px,28vh)}}
+main{display:flex;flex-direction:column;justify-content:space-evenly;align-items:center;height:auto;min-height:max(100svh,460px);padding:2vh 0;gap:40px}
+#home{position:static}
+.mail{margin-top:2vh}
+footer,.reading footer{position:relative;inset:auto;transform:none;display:flex;flex-direction:column-reverse;align-items:center;gap:17px}
+.reading footer{margin-top:auto;padding-top:80px}
+.reading #character,body:not(.reading) #character{margin:0}
+.box,.reading .box{width:min(100%,620px);flex:none}
+.box:after{content:"";position:absolute;left:50%;bottom:-12px;width:18px;height:18px;background:#fff0d4;border:solid #633c49;border-width:0 3px 3px 0;box-shadow:inset -4px -4px #edbd92;transform:translateX(-50%) rotate(45deg)}
+@media(max-height:760px){
+ h1{font-size:min(11vw,10vh)}
+ .mail img{width:min(32vw,17vh)}
+ .box{font-size:18px;padding:22px 14px 13px}
+ body:not(.reading) #character{width:min(30vw,23vh)}
+}
+@media(max-height:520px){
+ main{min-height:100svh;gap:26px;padding:4px 0}
+ .ornament{display:none}
+ .mail{margin-top:0}
+ .mail button{font-size:18px}
+ .box{font-size:16px;padding:17px 12px 8px}
+ #speaker{font-size:16px;top:-15px}
+ body:not(.reading) #character{width:20vh}
+}
+.mail button{display:grid;justify-items:center;grid-template-columns:minmax(4.5em,auto)}#music{position:fixed;top:10px;right:10px;background:#241c46df;border:2px solid #ffdfb9;border-radius:10px;padding:7px 10px;font-size:16px;z-index:2}#start{position:fixed;inset:0;width:100%;height:100%;background:#020918;overflow:hidden;isolation:isolate}
+#start img,#start canvas{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:clamp(100vw,178vh,154vw);image-rendering:pixelated;z-index:-1}
+
+@media(max-aspect-ratio:1/1){#start img,#start canvas{top:39%;mask-image:linear-gradient(transparent,#000 12% 83%,transparent)}}
+#menu{position:absolute;left:50%;top:82%;transform:translate(-50%,-50%);display:grid;gap:clamp(9px,1.6vh,18px);width:clamp(220px,28vw,330px)}
+#menu button,dialog button,#titleBack{color:#fff1ca;background:#120c39f5;border:2px solid #d6b27a;box-shadow:0 3px #040321,inset 0 0 0 3px #342259;padding:.22em .6em;font-size:clamp(17px,2.65vh,28px);text-shadow:0 2px #160a31}
+#menu #play{color:#ffdd78;font-size:clamp(22px,3.7vh,38px);border-color:#ffe181;animation:glow 1.2s steps(6) infinite alternate}
+#play:before,#play:after{content:"✦";display:inline-block;margin:0 12px;animation:twirl 2s steps(8) infinite}
+#menu button:hover,dialog button:hover,#titleBack:hover{background:#49307a;transform:translateY(-2px)}
+#menu button:active{transform:translateY(3px)}
+@keyframes glow{to{box-shadow:0 0 16px #ffcb67aa,inset 0 0 0 3px #794768}}
+@keyframes twirl{to{transform:rotate(180deg)}}
+@keyframes arrive{from{opacity:0;transform:translateY(12px)}}
+main:not([hidden]),dialog[open]{animation:arrive .32s steps(8)}
+#titleBack{position:fixed;top:10px;left:10px;font-size:16px;padding:7px 10px;z-index:2}
+.reading #titleBack{display:none}
+dialog{width:min(90vw,390px);box-sizing:border-box;color:#fff2cc;background:#140f38;border:3px solid #ffdc89;box-shadow:inset 0 0 0 5px #513467;padding:26px;font-size:20px}
+dialog::backdrop{background:#03041dc9}
+dialog h2{margin:0 0 18px;color:#ffdb83;font-size:30px}
+dialog label{display:block;text-align:left}
+dialog output{float:right}
+dialog input{width:100%;accent-color:#ffd576;margin:12px 0 22px}
+dialog button{font-size:18px;margin:5px}
+#cake img{width:96px;image-rendering:pixelated}
+#verdict{min-height:4em;margin:10px 0}
+@media(max-aspect-ratio:1/1){#menu{top:76%}}
+@media(max-height:545px) and (orientation:landscape){#menu{display:flex;justify-content:center;width:100%;align-items:center;top:84%}#menu button,#menu #play{font-size:17px;padding:8px}#play:before,#play:after{margin:0 4px}#cake img{display:none}}
+@media(prefers-reduced-motion:reduce){*,:before,:after{animation:none!important}}
+@media(min-aspect-ratio:2/1){#start img,#start canvas{width:200vh}}
+
+.mail button{position:relative}
+.mail button:disabled{cursor:default}
+.mail button:disabled img{filter:brightness(.78);transform:none}
+.mail button:disabled:after{content:"🔒";position:absolute;top:42%;left:50%;transform:translate(-50%,-50%);font-size:clamp(24px,4vh,40px);text-shadow:0 2px #522e42}
+#clock{margin:12px auto 0;width:fit-content;background:#160f39eb;padding:6px 16px;border:2px solid #efc88d;border-radius:8px;font-size:clamp(15px,2vh,21px);text-shadow:none}
+#clock strong{display:block;color:#ffdc8b;font-size:1.3em}
+#slice:disabled{cursor:default;color:#dfd4ed}
+#slice:disabled:before{content:"🔒 ";font-size:.75em}
+#hint{display:block;font-size:14px;color:#ffdda1}
+#home{padding-top:32px}
+@media(max-height:550px){#clock{margin-top:4px;padding:3px 8px}#clock strong{display:inline;margin-left:8px}#home{padding-top:12px}}
+@media(max-width:600px) and (max-height:700px){.reading main{gap:20px}.reading footer{padding-top:64px}}
+
+#slice{position:relative}
+#titleBack.reward:after,#slice.reward:after{
+ content:"";position:absolute;left:calc(100% + 9px);top:calc(50% - 10px);
+ width:30px;height:21px;background:linear-gradient(#fffbc0 48%,#ffc957 48%);
+ clip-path:polygon(0 40%,10% 40%,10% 20%,20% 20%,20% 0,40% 0,40% 30%,100% 30%,100% 70%,40% 70%,40% 100%,20% 100%,20% 80%,10% 80%,10% 60%,0 60%);
+ animation:point .55s steps(4) infinite alternate;pointer-events:none
+}
+@keyframes point{to{transform:translateX(6px)}}
+@media(max-width:360px),(max-height:545px){#slice.reward:after{left:auto;right:3px;width:16px}#menu #slice.reward{padding-right:24px}}
+
+@font-face{font-family:Jersey;src:url(jersey.ttf) format("truetype")} #words{font-family:Jersey,"Segoe UI",system-ui,sans-serif;font-weight:400;line-height:1.12;letter-spacing:.015em}
+#words{font-size:clamp(23px,2.2vw,29px);color:#442b34}
+#guardSprite{position:absolute;pointer-events:none;image-rendering:pixelated;filter:drop-shadow(0 4px #22173888)}
+.guard.ready #character{visibility:hidden}
+@media(max-height:540px){#words{font-size:19px;line-height:1.25}}
+
+
+footer.departing :is(.box,#dots),footer.arriving #dots{visibility:hidden}
+footer.departing :is(#guardSprite,#character){animation:depart .8s steps(12) both;transform-origin:bottom center}
+@keyframes depart{
+ 0%{opacity:1}
+ 25%{transform:translateY(3%) rotate(-8deg)}
+ 55%{transform:translate(-30%,-14%) rotate(-6deg);opacity:1}
+ 100%{transform:translate(-75%,0);opacity:0}
+}
+footer.arriving #character{animation:appear .78s steps(14) both}
+@keyframes appear{
+ 0%{opacity:0;transform:translateY(12%);filter:brightness(3)}
+ 55%{opacity:1;transform:translateY(-10%);filter:brightness(1.35)}
+ 80%{transform:translateY(0)}
+ 90%{transform:translateY(-3%)}
+}
+footer.arriving:after{
+ content:"";position:absolute;bottom:12%;left:50%;width:6px;height:6px;
+ background:#fff6cf;box-shadow:-54px -22px #ffbf75,55px 4px #ff99bc,38px -55px #fff9b7,-35px 9px #ffe8b2,6px -75px white,-43px -59px #ff94ca,65px -36px #fff9b7;
+ animation:dust .8s steps(10) both;pointer-events:none
+}
+@keyframes dust{from{transform:translateY(0) scale(.4);opacity:0}35%{opacity:1}to{transform:translateY(-55px) scale(1.4);opacity:0}}
+</style>
+<section id="start"><img src="pixel-title.png" alt="THE LEGEND OF LYZ &amp; LEXI"><canvas aria-hidden="true" width="320" height="180"></canvas>
+<nav id="menu" aria-label="Title menu">
+<button id="play">START</button>
+<button id="settings">Settings</button>
+<button id="slice">Last Slice Roulette<small id="hint">Read both letters to unlock</small></button>
+</nav></section>
+<dialog id="options" aria-labelledby="optTitle">
+<h2 id="optTitle">Settings</h2>
+<label>Music <output id="mv"></output><input id="level" type="range" value="42"></label>
+<label>Sound effects <output id="sv"></output><input id="effects" type="range" value="65"></label>
+<button class="close">Done</button></dialog>
+<dialog id="cake" aria-labelledby="cakeTitle"><h2 id="cakeTitle">Who gets the last slice?</h2>
+<img src="clover-rabbit.gif" alt="Don win"><p id="verdict" aria-live="polite">Don win promises to be a completely impartial judge.</p>
+<button id="roll">Spin!</button><button class="close">Back</button></dialog>
+<main hidden><button id="titleBack">‹ Title</button>
+<section id="home">
+<div class="ornament">✦ <svg viewBox="0 0 11 9"><path d="M1 0h3v1h1v1h1V1h1V0h3v1h1v3h-1v1H9v1H8v1H7v1H6v1H5V8H4V7H3V6H2V5H1V4H0V1h1Z"/></svg> ✦</div>
+<h1>Lyz <span>&amp;</span> Lexi</h1>
+<div class="mail"><button><img src="letter.gif" alt="">For Lyz</button><button><img src="letter.gif" alt="">For Lexi</button></div><div id="clock">Opens Jan 1, 2027 at midnight PST<strong id="remaining" role="timer"></strong></div>
+</section>
+<button hidden id="back">‹ Letters</button>
+<footer><canvas id="guardSprite" hidden width="192" height="192" aria-hidden="true"></canvas><img hidden id="dots" src="typing-trio.gif" alt="Typing…"><img id="character" src="barbie.gif" alt="">
+<div class="box"><span id="speaker">Barbie</span><div id="words" aria-live="polite"></div><button hidden id="next"></button></div></footer>
+</main>
+<audio id="theme" autoplay loop preload="auto" src="gerudo.mp3"></audio>
+<audio id="opening" loop preload="auto" src="kokiri.mp3"></audio>
+<audio id="cards" loop preload="auto" src="mipha.mp3"></audio>
+<button hidden id="music">♪ Play music</button>
+<script>
+const greeting="Happy wedding day, you two! Andrea, please open Lyz’s letter first. Then pass it to Lexi for hers! ♥"
+function welcome(){
+ const guard=locked()
+ const actor=get('character')
+ const src=guard?'akeno.png':'barbie.gif'
+ if(actor.getAttribute('src')!==src)actor.src=src
+ actor.parentElement.classList.toggle('guard',guard)
+ updateKnight()
+ get('speaker').textContent=guard?'Akeno':'Barbie'
+ if(guard)return 'NO TRESPASSING WAIT UNTIL DAY!! (jijijijijiji the developer is tired)'
+ if(seen.size===2)return 'You two are my favorite co-op team! ♥ You unlocked a surprise on the Title Screen. Follow the arrow!'
+ if(seen.has(0))return 'Lexi’s letter is unlocked! Andrea, pass it over and give your wife a hug. ♥'
+ if(seen.has(1))return 'Andrea, your letter is waiting for you! ♥'
+ return greeting
+}
+const intro=[
+ "Holi, espero que estes bien...",
+ "La realidad es que ya te dije lo que tenia que decirte pero...",
+ "Hay alguien que tambien quiere decirte algo pero pues fisicamente no puede...",
+ "Asi que se me ocurrio hacerlo de esta manera...",
+ "Ven...",
+ "Ya puedes salir..."
+]
+const letters=[
+[
+ "Hola... ¿Como estas Anndrea?",
+ "Me has extrañado, ¿verdad?... Yo a ti también, aunque me tienes entre Japón, Puerto Rico y California...",
+ "Jamás pensé que visitaría Japón después de viejo, jajaja..",
+ "Sabes, en estos años, aunque no lo creas, he estado muy bien; puedo verte crecer a ti y a Nicole a la vez aunque se encuentren lejos de sí mismas...",
+ "Debo admitir que no del todo bien... No hay café ni sopas de letras donde estoy, pero ¿qué se puede hacer? jajaja...",
+ "Quiero que en este día tan importante solo pienses en ti y en tu futuro con Lexi...",
+ "Estoy muy orgulloso de la persona y la mujer en que te has convertido...",
+ "Fuiste mi primera nieta, me llenaste de una felicidad que jamás pensé en conocer ni que necesitaba y después fueron dos hermosas nietas...",
+ "Oye.. aun le tienes miedo a los lagartijos?",
+ "Jajaja, no te preocupes los sigo espantando por ti mientras pueda...",
+ "Extraño ver National Geographic con ustedes, pero el tiempo aquí en la tierra no me permitió seguir...",
+ "Esto no significa que no estoy del todo; mi presencia y mi alma están donde quiera que vayas...",
+ "Estés feliz, triste o hasta enojada, yo estaré contigo siempre...",
+ "Estoy más que agradecido con Mindy por haberme hecho abuelo de alguien tan maravillosa como tú...",
+ "No hay palabras que describan cómo me siento en saber en qué te casas y estás formando tu propia familia...",
+ "Espero que en este nuevo capítulo de tu vida esté lleno de aprendizaje y felicidad...",
+ "Estoy listo para verte caminar el altar y celebrar contigo este día tan importante...",
+ "Te amo mucho, Anndrea...",
+ "Hasta pronto..."
+],
+[
+ "Hello Lexi...",
+ "It's a pleasure to finally meet you, my name is Raul but everyone calls me Don Win...",
+ "I'm Anndrea’s grandpa but I'm pretty sure you already know that...",
+ "I bet you are asking how do i know such great English, well i got a D+ on my last exam so I'm pretty good at it hahaha...",
+ "Is such a shame i have to meet you like this, but I do have to say I'm very happy...",
+ "I don't understand a lot of things I'm a very old man but i do understand that you love my grand daughter and that to me is very important...",
+ "I am more than happy that you get to call my dear Anndrea “Wife” she's brilliant and for me perfect...",
+ "When I say I don't understand certain things i don't want you to think something bad...",
+ "Sadly i do have some problems, that i do know you are aware of...",
+ "Despite this even though my physical body isn't here anymore, my soul is & i want you to know that ill be there with both of you on good times or bad times...",
+ "Your wedding day is a day to remember forever and a day to cherish everyday...",
+ "Please there is something i want you to do for me...",
+ "Take care of my dear Anndrea, grow with her, love her & cherish every single day of both of your lives together...",
+ "Also can yo help me get rid of lizards too... I try but sometimes i fail hahaha...",
+ "Thank you Lexi...",
+ "For loving my Anndrea...",
+ "For showing her what happiness is...",
+ "For being her happiness...",
+ "Happy wedding day...",
+ "Until next time Lexi it's a pleasure to finally have met my new beautiful family member..."
+]]
+const lexiIntro=[
+ "Hey, Lexi! I hope you’re doing well...",
+ "The truth is, I’ve already said what I wanted to say to you, but...",
+ "There’s someone else who wants to tell you something, too. He can’t be here in person...",
+ "So I thought of a way to make it happen...",
+ "Come on...",
+ "You can come out now..."
+]
+letters[0].unshift(...intro)
+letters[1].unshift(...lexiIntro)
+const ending="Lyz & Lexi, may you always save each other the last dance. Happy wedding day, with all my love. ♥"
+const get=id=>document.getElementById(id), buttons=[...document.querySelectorAll('.mail button')], next=get('next'),back=get('back'),words=get('words'),dots=get('dots'),seen=new Set()
+
+const unlockAt=Date.parse('2027-01-01T00:00:00-08:00')
+const locked=()=>Date.now()<unlockAt
+const progressKey='lyz-lexi-2027-read-'+'v2-'
+for(let i=0;i<2;i++){
+ try{if((i===0||seen.has(0))&&localStorage.getItem(progressKey+i+(i===1?'-lexi-final':''))==='yes')seen.add(i)}catch{}
+}
+
+let swapTimer
+function cancelSwap(){
+ clearTimeout(swapTimer)
+ document.querySelector('footer').classList.remove('departing','arriving')
+}
+function unlockScene(){
+ cancelSwap()
+ clearTimeout(timer)
+ const holder=actorImage.parentElement
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){show(true);return}
+ holder.classList.add('departing')
+ pop(420,.14)
+ swapTimer=setTimeout(()=>{
+  holder.classList.remove('departing')
+  show(true)
+  holder.classList.add('arriving')
+  pop(880,.18)
+  swapTimer=setTimeout(cancelSwap,800)
+ },800)
+}
+function refreshLocks(){
+ const wait=locked()
+ if(!wait && buttons[0].disabled && !get('home').hidden && get('start').hidden)unlockScene()
+ const seconds=Math.max(0,Math.ceil((unlockAt-Date.now())/1000))
+ const pad=n=>String(Math.floor(n)).padStart(2,'0')
+ get('clock').hidden=!wait
+ if(wait)get('remaining').textContent=Math.floor(seconds/86400)+'d '+pad(seconds/3600%24)+'h '+pad(seconds/60%60)+'m '+pad(seconds%60)+'s'
+ buttons.forEach((b,i)=>b.disabled=blocked('letter'+i))
+ get('slice').disabled=wait||seen.size<2
+ get('hint').hidden=!get('slice').disabled
+ for(const id of ['titleBack','slice'])get(id).classList.toggle('reward',!get('slice').disabled)
+}
+refreshLocks()
+setInterval(refreshLocks,500)
+document.addEventListener('visibilitychange',refreshLocks)
+const theme=get("theme")
+const opening=get('opening'),cards=get('cards'),music=get('music')
+
+const level=get('level'),effects=get('effects')
+function levels(){
+ theme.volume=level.value/150
+ opening.volume=level.value/150
+ cards.volume=level.value/100
+ get('mv').textContent=level.value+'%'
+ get('sv').textContent=effects.value+'%'
+}
+for(const control of [level,effects]){
+ try{control.value=localStorage.getItem('wedding-'+control.id)??control.value}catch{}
+ control.oninput=()=>{
+  levels()
+  try{localStorage.setItem('wedding-'+control.id,control.value)}catch{}
+ }
+}
+effects.onchange=()=>pop(520)
+levels()
+let track=theme,muted=false
+function updateMusic(){
+ music.hidden=track.paused&&!muted
+ music.textContent=track.paused?'♪ Resume music':'♪ Pause music'
+}
+function playScene(song){
+ if(track!==song){
+   track.pause()
+   track=song
+   if(song===cards)song.currentTime=0
+ }
+ if(!muted && track.paused)track.play().catch(updateMusic)
+ updateMusic()
+}
+music.onclick=()=>{
+ muted=!track.paused
+ if(muted)track.pause()
+ else playScene(track)
+ updateMusic()
+}
+function resumeOnInteraction(e){
+ if(e.target!==music && !muted && track.paused)playScene(track)
+}
+for(const event of ['pointerdown','pointerup','touchend','keydown','click']){
+ document.addEventListener(event,resumeOnInteraction,{capture:true,passive:true})
+}
+for(const song of [theme,opening,cards]){
+ song.addEventListener('playing',updateMusic)
+ song.addEventListener('pause',updateMusic)
+}
+document.addEventListener('visibilitychange',()=>{
+ if(!document.hidden&&!muted&&track.paused)playScene(track)
+})
+
+let timer,who,page
+
+const knight=get('guardSprite'),actorImage=get('character')
+const ink=knight.getContext('2d')
+let guardTick
+function placeKnight(){
+ knight.style.cssText='width:'+actorImage.offsetWidth+'px;left:'+actorImage.offsetLeft+'px;top:'+actorImage.offsetTop+'px'
+}
+function updateKnight(){
+ clearInterval(guardTick)
+ const holder=actorImage.parentElement
+ holder.classList.remove('ready')
+ knight.hidden=true
+ if(!holder.classList.contains('guard')||!actorImage.naturalWidth||!actorImage.complete||matchMedia('(prefers-reduced-motion: reduce)').matches)return
+ placeKnight()
+ knight.hidden=false
+ holder.classList.add('ready')
+ let frame=0
+ function draw(){
+  if(get('start').hidden===false)return
+  const t=frame++%96
+  ink.clearRect(0,0,192,192)
+  ink.save()
+  ink.scale(192/1254,192/1254)
+  const lift=Math.round(2*Math.sin(t*Math.PI/16))*6
+  const glove=new Path2D('M995 510H1254V790L1100 870L1010 842L960 788L964 650L995 612Z')
+  const body=new Path2D()
+  body.rect(0,0,1254,1254)
+  body.addPath(glove)
+  ink.save()
+  ink.clip(body,'evenodd')
+  ink.drawImage(actorImage,0,lift,1254,1254-lift)
+  ink.restore()
+  ink.translate(0,lift*.55)
+  ink.save()
+  ink.translate(1030,800)
+  ink.rotate(t<27?Math.sin(t*Math.PI/6.75)*.18:0)
+  ink.translate(-1030,-800)
+  ink.clip(glove)
+  ink.drawImage(actorImage,0,0)
+  ink.restore()
+  if([17,18,57,58,62,63].includes(t)){
+   for(const [x,y] of [[712,583],[854,566]]){
+    ink.fillStyle='#3b1d15'
+    ink.fillRect(x-27,y-34,54,68)
+    ink.fillStyle='#ffca62'
+    ink.fillRect(x-21,y+4,42,9)
+   }
+  }
+  for(const [x,y,start] of [[553,256,4],[329,891,31],[803,260,65]]){
+   const size=6-Math.abs(t-start-6)
+   if(size>0){
+    ink.fillStyle='#fffbe0'
+    ink.fillRect(x-7,y-size*10,14,size*20)
+    ink.fillRect(x-size*8,y-7,size*16,14)
+   }
+  }
+  ink.restore()
+ }
+ draw()
+ guardTick=setInterval(draw,85)
+}
+new ResizeObserver(placeKnight).observe(actorImage)
+actorImage.addEventListener('load',updateKnight)
+function positionDots(){
+ placeKnight()
+ const actor=get('character')
+ dots.style.left=(actor.offsetLeft+actor.offsetWidth/2)+'px'
+ dots.style.top=actor.offsetTop+'px'
+}
+
+window.addEventListener('resize',positionDots)
+get('character').addEventListener('load',positionDots)
+document.fonts.ready.then(positionDots)
+let audio,typing=false,line
+
+let frameId
+function animateTitle(){
+ cancelAnimationFrame(frameId)
+ const ctx=document.querySelector('#start canvas').getContext('2d')
+ const paint=(x,y,w,h,color,alpha=1)=>{
+   ctx.globalAlpha=alpha
+   ctx.fillStyle=color
+   ctx.fillRect(Math.round(x),Math.round(y),w,h)
+ }
+ function star(x,y,r){
+   paint(x-r,y,2*r+1,1,'#ccedff')
+   paint(x,y-r,1,2*r+1,'#fff')
+ }
+ const stars=[[85,8],[180,9],[278,16],[46,21],[266,45],[132,9],[60,45],[240,6],[110,4],[202,3],[31,9],[269,33]]
+ function frame(ms){
+   if(get('start').hidden)return
+   const t=Math.floor(ms/65)
+   ctx.clearRect(0,0,320,180)
+   stars.forEach(([x,y],i)=>{
+     const r=Math.round(3*Math.sin(t*.19+i*7))
+     if(r>0)star(x,y,r)
+   })
+   const shine=t%85
+   if(shine<30)star(86+shine*3,86,Math.round(4*Math.sin(shine/30*Math.PI)))
+   for(let i=0;i<56;i++){
+     const d=(i*17+t*(2+i%3))%49
+     const x=100+i*19%53+Math.round(4*Math.exp(-d/7))
+     paint(x,121+d,1+i%2,Math.min(3+i%7,50-d),i%3?'#ddffff':'#0070ce',.55)
+   }
+   for(let i=0;i<48;i++){
+     const p=(t+i*7)%22/22
+     const x=98+i*13%58+(i%2?1:-1)*p*10
+     paint(x,172-4*p*(1-p)*(4+i%10),2,2,'#e2ffff',1-p)
+   }
+   for(let i=0;i<24;i++){
+     const x=63+i*6+5*Math.sin(t*.1+i)
+     const y=176+3*Math.sin(i*4+t*.22)
+     paint(x,y,14,5,'#98caff',.35)
+     paint(x+3,y-2,8,2,'#c6efff',.3)
+   }
+   frameId=requestAnimationFrame(frame)
+ }
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)frameId=requestAnimationFrame(frame)
+}
+animateTitle()
+function enter(){
+ cancelAnimationFrame(frameId)
+ get('start').hidden=true
+ document.querySelector('main').hidden=false
+ music.hidden=false
+ playScene(opening)
+ pop(620,.12)
+ show(true)
+ if(!locked())buttons[seen.has(0)?1:0].focus({preventScroll:true})
+}
+function pop(hz,length=.07,volume=.045){
+ if(!window.AudioContext || !Number(effects.value))return
+ volume*=effects.value/65
+ audio??=new AudioContext()
+ if(audio.state!=='running'){
+   if(!navigator.userActivation.hasBeenActive)return
+   audio.resume().catch(()=>{})
+ }
+ const t=audio.currentTime,o=audio.createOscillator(),gain=audio.createGain()
+ o.type='triangle'
+ o.frequency.setValueAtTime(hz,t)
+ o.frequency.exponentialRampToValueAtTime(hz*1.55,t+length)
+ gain.gain.setValueAtTime(0,t)
+ gain.gain.linearRampToValueAtTime(volume,t+.005)
+ gain.gain.exponentialRampToValueAtTime(.0001,t+length)
+ o.connect(gain).connect(audio.destination)
+ o.start(t);o.stop(t+length)
+}
+buttons.forEach((b,i)=>{
+ b.onpointerenter=e=>{if(e.pointerType==='mouse')pop(540+i*100,.1)}
+})
+function finish(){
+ clearEntrance()
+ clearTimeout(timer)
+ typing=false
+ dots.hidden=true
+ words.textContent=line
+ words.removeAttribute('aria-busy')
+ if(next.hidden)return
+ if(page===letters[who].length-1){
+  seen.add(who)
+  try{localStorage.setItem(progressKey+who+(who===1?'-lexi-final':''),'yes')}catch{}
+  refreshLocks()
+ }
+ next.textContent=page<letters[who].length-1?'Next ▸':page===letters[who].length-1&&seen.size===2?'For both of you ▸':'Back to letters ▸'
+}
+
+function clearEntrance(){
+ const actor=get('character')
+ actor.getAnimations().filter(a=>!a.animationName).forEach(a=>a.cancel())
+ document.querySelectorAll('.win-star').forEach(star=>star.remove())
+ dots.style.visibility=''
+}
+function welcomeDonWin(){
+ const actor=get('character')
+ dots.style.visibility='hidden'
+ actor.animate([
+  {opacity:0,transform:'translate(-65%,18%)',offset:0,easing:'ease-out'},
+  {opacity:1,transform:'translate(-30%,-33%)',offset:.35,easing:'ease-in'},
+  {transform:'translate(0,0)',offset:.7,easing:'ease-out'},
+  {transform:'translateY(-6%)',offset:.84,easing:'ease-in'},
+  {transform:'translateY(0)',offset:1}
+ ],{duration:900})
+ for(let i=0;i<12;i++){
+  const star=document.createElement('i')
+  star.className='win-star'
+  star.style.cssText='position:absolute;pointer-events:none;width:14px;height:14px;clip-path:polygon(40% 0,60% 0,60% 40%,100% 40%,100% 60%,60% 60%,60% 100%,40% 100%,40% 60%,0 60%,0 40%,40% 40%);background:'+(i%2?'#fffacb':'#ffca61')
+  star.style.left='calc(50% - 7px)'
+  star.style.bottom=actor.offsetHeight*.35+'px'
+  actor.parentElement.append(star)
+  const angle=i*Math.PI/6,r=actor.offsetWidth*(.55+.15*(i%3))
+  const x=Math.cos(angle)*r,y=Math.sin(angle)*r*.62-r*.35
+  const move=k=>'translate('+x*k+'px,'+y*k+'px)'
+  star.animate([{opacity:0,transform:move(.2)},{opacity:1,transform:move(.7),offset:.4},{opacity:0,transform:move(1)+' scale(.25)'}],{delay:410+i%3*55,duration:610,fill:'both'}).onfinish=()=>star.remove()
+ }
+}
+function show(isGreeting=false){
+ clearEntrance()
+ const arriving=!isGreeting && page===(who===0?intro:lexiIntro).length && !matchMedia('(prefers-reduced-motion: reduce)').matches
+
+ clearTimeout(timer)
+ line=isGreeting?welcome():page===letters[who].length?ending:letters[who][page]
+ if(!isGreeting && page===(who===0?intro:lexiIntro).length){
+  get('character').src='clover-rabbit.gif'
+  get('speaker').textContent='Don Win'
+ }
+ words.lang=!isGreeting && who===0 && page<letters[0].length?'es':'en'
+ typing=true
+ words.setAttribute('aria-busy','true')
+ const visible=document.createElement('span'),rest=document.createElement('span')
+ rest.style.visibility='hidden'
+ rest.textContent=line
+ words.replaceChildren(visible,rest)
+ dots.hidden=false
+ next.hidden=isGreeting
+ positionDots()
+ next.textContent='Skip ▸'
+ let n=0
+ function type(){
+   dots.hidden=true
+   const ch=line[n++]
+   visible.textContent=line.slice(0,n)
+   rest.textContent=line.slice(n)
+   if(n%2 && ch.trim())pop(440+ch.charCodeAt(0)%7*28,.044,.024)
+   if(n===line.length)return finish()
+   timer=setTimeout(type,/[.,!?]/.test(ch)?125:32)
+ }
+ if(arriving){
+  welcomeDonWin()
+  timer=setTimeout(()=>{
+   dots.style.visibility=''
+   positionDots()
+   timer=setTimeout(type,1200)
+  },900)
+ }else timer=setTimeout(type,1200)
+}
+function openLetter(i){
+ get('character').parentElement.classList.remove('guard')
+ updateKnight()
+ pop(700,.13);who=i;page=0
+ document.body.className='reading';playScene(cards)
+ get('home').hidden=true;back.hidden=false;back.focus()
+ get('character').src='barbie.gif'
+ get('speaker').textContent='Barbie'
+ show()
+}
+next.onclick=()=>{pop(800,.11);if(typing)return finish();if(page<letters[who].length-1||page===letters[who].length-1&&seen.size===2){page++;show()}else back.click()}
+function home(){
+ clearTimeout(timer)
+ typing=false;words.removeAttribute('aria-busy');document.body.className='';playScene(opening)
+ get('home').hidden=false
+ back.hidden=next.hidden=dots.hidden=true
+ get('character').src='barbie.gif'
+ get('speaker').textContent='Barbie'
+ show(true)
+ ;(seen.size===2?get('titleBack'):buttons[seen.has(0)?1:0]).focus({preventScroll:true})
+}
+
+const title=get('start'),main=document.querySelector('main')
+let spin
+function blocked(view){
+ return (view.startsWith('letter')&&locked())||(view==='letter1'&&!seen.has(0))||(view==='cake'&&(locked()||seen.size<2))
+}
+function display(view){
+ cancelSwap()
+ clearEntrance()
+ if(blocked(view)){history.back();return}
+ clearTimeout(spin)
+ for(const dialog of document.querySelectorAll('dialog[open]'))dialog.close()
+ if(view==='options'||view==='cake'){
+  get('verdict').textContent='Don win promises to be a completely impartial judge.'
+  get('roll').disabled=false
+  get(view).showModal()
+ }else if(view==='title'){
+  clearTimeout(timer)
+  typing=false
+  track.pause()
+  opening.currentTime=0
+  main.hidden=true
+  clearInterval(guardTick)
+  playScene(theme)
+  title.hidden=false
+  document.body.className=''
+  animateTitle()
+ }else if(view==='home'){
+  if(title.hidden)home()
+  else enter()
+ }else if(view==='letter0'||view==='letter1')openLetter(Number(view.at(-1)))
+}
+function go(view){
+ if(blocked(view))return
+ history.pushState({view},'')
+ display(view)
+}
+music.hidden=false
+playScene(theme)
+history.replaceState({view:'title'},'')
+window.onpopstate=e=>display(e.state?.view||'title')
+get('play').onclick=()=>go('home')
+get('settings').onclick=()=>go('options')
+get('slice').onclick=()=>go('cake')
+buttons.forEach((b,i)=>b.onclick=()=>go('letter'+i))
+function previous(){
+ if(history.state?.view!=='title')history.back()
+}
+back.onclick=get('titleBack').onclick=previous
+document.querySelectorAll('.close').forEach(b=>b.onclick=previous)
+document.querySelectorAll('dialog').forEach(d=>d.oncancel=e=>{e.preventDefault();previous()})
+document.onkeydown=e=>{
+ if(e.key!=='Backspace'&&e.key!=='Escape')return
+ e.preventDefault()
+ if(!e.repeat)previous()
+}
+get('roll').onclick=()=>{
+ const results=['Lyz wins! Lexi gets the frosting off her nose.','Lexi wins! Lyz gets the first bite. Marriage is complicated.','Don win ate it while you were reading the rules.','A tie! Two forks. One slice. Suddenly this is a co-op game.']
+ const pick=Math.floor(Math.random()*results.length)
+ get('roll').disabled=true
+ let count=0
+ function tick(){
+  get('verdict').textContent=['Lyz…','Lexi…','Don win…'][count%3]
+  pop(400+count*24)
+  if(++count<12)spin=setTimeout(tick,70+count*9)
+  else{
+   get('verdict').textContent=results[pick]
+   get('roll').disabled=false
+   get('roll').textContent='Spin again'
+  }
+ }
+ tick()
+}
+</script></html>
